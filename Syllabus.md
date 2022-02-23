@@ -26,3 +26,9 @@
 - `include` and `_revInclude`
 - How DOB can be recorded
 - Primitive Extensions
+
+# Exercise 3
+
+## Core Concepts
+- Reinforcing previous exercise lessons
+- Using FHIR with RxNorm APIs
