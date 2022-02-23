@@ -67,9 +67,7 @@
   - MED-RT (what it may treat), ATC (drug classification)
   - `apply` a `get_atc_class` method
 - Open FDA API
-  - There are lots of APIs out there.
-- 
-
+  - There are lots of APIs out there
 
 ---
 
