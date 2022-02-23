@@ -8,7 +8,7 @@
 # Exercise 1
 
 ## Core Concepts
-- Resources
+- FHIR Resources & Data Types
 - CapabilityStatements
 - FHIR Interactions
 - Basic FHIR Searches
