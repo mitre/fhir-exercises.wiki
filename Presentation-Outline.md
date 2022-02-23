@@ -116,3 +116,28 @@ Note: the KF Graphs are basede on the entire KF population, but we'll be focusin
   - How KF reports death
   - biggest chain and include yet
   - lifelines survival study
+
+---
+
+# Exercise 3
+
+### 1. Query all active prescriptions
+- Get MedicationRequests and save resources to list
+- Convert to DataFrame with `json_normalize`
+
+### 2. Understand RxNorm Drug-Drug Interaction API
+- Read API docs
+- Identify elements in the FHIR MedicationRequest resource that we need
+- Test out the API with a couple combinations
+
+### 3. Construct a list of drugs per patient
+- Extract RxNorm codes from a list of MedicationRequest Resources
+  - Turn that into a method
+- Apply that method to our dataframe and only keep `subject.reference`, `status` and `rxcode`
+- Make sure all the Medications are active
+- Mention that more complex analysiswould take things like dispense date into account
+- Create a list of RxNorm codes per patient
+
+### 4. Determine each patient's drug interactions
+- Create method for checking if a drug interaction is present
+- Apply that method to our DataFrame
