@@ -1,7 +1,5 @@
-# How to update the cookie from Kids First
-
-## The Basic Process
-Navigate to https://kf-api-fhir-service.kidsfirstdrc.org/metadata 
+# The Basic Process
+Navigate to https://kf-api-fhir-service.kidsfirstdrc.org/metadata   
 You will be asked to login with either a Google account or NIH corporate email. Note that registration in advance is not required.
 
 
@@ -22,7 +20,7 @@ From here you will want to open the developer tools for your particular browser,
 * [Firefox](#firefox)
 * [Safari](#safari)
 
-## Chrome / Edge
+# Chrome / Edge
 (Edge is based on Chrome, so the same instructions apply to both)
 
 Hit F12 to open Developer Tools, you will see something similar to this (the panel may be on the right or on the bottom).
@@ -49,7 +47,7 @@ To get the actual value of the cookie, right-click within the Value column and c
 
 The field will then enter edit mode and select the value, which you can copy with Ctrl-C on Windows, Cmd-C on Mac, or Right-click and select Copy.
  
-## Firefox
+# Firefox
 
 Hit F12 to open Developer Tools, you will see something similar to this:
 
@@ -85,7 +83,7 @@ Note that this will also copy the name of the cookie along with the value, so wh
 
 
  
-## Safari
+# Safari
 Note: first you must enable the Develop menu. If you don’t see the Develop menu in the menu bar, choose Safari > Preferences, click Advanced, then select “Show Develop menu in menu bar.”
  
 ![safari1](https://user-images.githubusercontent.com/13512036/157041799-6901b2bb-f689-417c-a21a-5bc7fab1169b.png)
