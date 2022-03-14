@@ -104,3 +104,14 @@ Then in the popup the full value will be automatically selected, copy it with Cm
  
 ![safari5](https://user-images.githubusercontent.com/13512036/157041864-50c0a667-39fa-4b8a-afd5-f1043385e695.png)
 
+# R: updating the cookie
+
+[The R version of Exercise 2](https://github.com/mitre/fhir-exercises/blob/main/R/exercise_2.Rmd#L59) includes a URL that points to the cookie used for Kids First access. If the cookie at the default URL that's provided (`https://github.com/mitre/fhir-exercises/raw/main/kf_cookie.txt`) isn't up to date, you can post your own cookie:
+
+1. Use the steps above to extract a working cookie from your web browser.
+2. Go to <https://gist.github.com>, and sign in with your GitHub account.
+3. Create a new "secret gist" with the contents of your cookie in a file called `kf_cookie.txt`. This will load a page like [this](https://gist.github.com/masnick/bb3419424109324d803323663eee63fa).
+4. Click the "Raw" button on your cookie. This will load a page with a URL like `https://gist.githubusercontent.com/masnick/bb3419424109324d803323663eee63fa/raw/9c60ec798a62abadf68324c3b8e42d47c99c0817/kf_cookie.txt`.
+5. Replace `kf_cookie_url <<- "https://github.com/mitre/fhir-exercises/raw/main/kf_cookie.txt"` with `kf_cookie_url <<- "https://gist.githubusercontent.com/masnick/bb3419424109324d803323663eee63fa/raw/9c60ec798a62abadf68324c3b8e42d47c99c0817/kf_cookie.txt"` in your RMarkdown file.
+
+Note that the patch to `fhircrackr` may not work after `fhircrackr` is updated. If you are using `renv::restore()` to create your local environment, it should pin to the specific version of `fhircrackr` that matches the patch to avoid this problem.
